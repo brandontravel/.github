@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+<p align="center">
+  <a href="https://github.com/sponsors/brandonhimpfen"><img src="https://srv-cdn.himpfen.io/badges/github/github-flat.svg" alt="GitHub Sponsor"></a>
+  <a href="https://buymeacoffee.com/brandonhimpfen"><img src="https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg" alt="Buy Me a Coffee"></a>
+  <a href="https://ko-fi.com/brandonhimpfen"><img src="https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg" alt="Ko-Fi"></a>
+  <a href="https://paypal.me/brandonhimpfen"><img src="https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg" alt="PayPal"></a>
+</p>
+
 **Brandon Travel** is a travel intelligence initiative focused on building open, data-driven tools and resources for travelers, digital nomads, and the global travel community.
 
 We create open-source datasets, APIs, algorithms, and utilities that make travel planning smarter, safer, and more accessible — with a special emphasis on supporting solo travelers.
